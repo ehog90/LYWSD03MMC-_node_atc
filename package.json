@@ -1,0 +1,33 @@
+{
+    "name": "lywsd03mmc-atc-reader",
+    "version": "1.0.0",
+    "description": "Node.js TypeScript project to read temperature, humidity, and battery data from LYWSD03MMC sensor with ATC firmware",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "dev": "ts-node src/index.ts",
+        "example": "ts-node src/example.ts",
+        "watch": "tsc -w",
+        "clean": "rm -rf dist"
+    },
+    "keywords": [
+        "bluetooth",
+        "ble",
+        "lywsd03mmc",
+        "atc",
+        "sensor",
+        "temperature",
+        "humidity"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@abandonware/noble": "^1.9.2-15"
+    },
+    "devDependencies": {
+        "@types/node": "^20.10.6",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.3.3"
+    }
+}
